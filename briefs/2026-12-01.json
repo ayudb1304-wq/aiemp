@@ -229,7 +229,7 @@
    "why": "70d overdue"
   }
  ],
- "claude_error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChbZBBkc6ZHzF8kTrKvmj'}",
+ "claude_error": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChbpeuanU4voZbgHJSoPV'}",
  "batches": [],
  "delegate": [],
  "threads": [],
