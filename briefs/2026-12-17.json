@@ -229,7 +229,7 @@
    "why": "86d overdue"
   }
  ],
- "claude_error": "401 invalid x-api-key (request_id: req_011Ci6z8ZksMaSe17o7UT2VQ, path: /v1/messages, type: authentication_error)",
+ "claude_error": "401 invalid x-api-key (request_id: req_011Ci7Bjk7UFY3HY9JsmaYWn, path: /v1/messages, type: authentication_error)",
  "batches": [],
  "delegate": [],
  "threads": [],
