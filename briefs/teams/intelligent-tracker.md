@@ -1,14 +1,14 @@
-# Intelligent Tracker: 2026-12-18
+# Intelligent Tracker: 2026-12-21
 
 ## Due today / overdue
-- `2026-09-21-intelligent-tracker-01` P2 **Laxmikant**: Verify and add date-based validation for inserting a new stage above or between existing stages in the plan tree. **(88d overdue)** [draft](../drafts/2026-09-21-intelligent-tracker-01.md)
-- `2026-09-21-intelligent-tracker-02` P2 **Laxmikant**: Add a 'my tasks' filter to the plan tree so team members can see only the tasks assigned to them. **(88d overdue)**
-- `2026-09-22-intelligent-tracker-02` P2 **Ashwini**: Share the full project plan through UAT with Sreekumar, including the date it will be available. **(87d overdue)** [draft](../drafts/2026-09-22-intelligent-tracker-02.md)
-- `2026-09-24-intelligent-tracker-01` P2 **Laxmikant**: Build the checklist items and add-dependency screens in the plan tree. **(85d overdue)**
-- `2026-09-24-intelligent-tracker-02` P2 **Johan**: Continue building the create functionality for the Change Request module. **(85d overdue)**
-- `2026-09-24-intelligent-tracker-03` P2 **Samuel**: Continue building the create functionality for the Issues module. **(85d overdue)**
-- `2026-09-24-intelligent-tracker-04` P2 **Ashwini**: Send a group mail summarizing today's roadblocks. **(85d overdue)** [draft](../drafts/2026-09-24-intelligent-tracker-04.md)
-- `2026-09-22-intelligent-tracker-01` P2 **Ashwini**: Publish a weekly plan every Monday showing the team's planned activities and dates. **(81d overdue)** [draft](../drafts/2026-09-22-intelligent-tracker-01.md)
+- `2026-09-21-intelligent-tracker-01` P2 **Laxmikant**: Verify and add date-based validation for inserting a new stage above or between existing stages in the plan tree. **(91d overdue)** [draft](../drafts/2026-09-21-intelligent-tracker-01.md)
+- `2026-09-21-intelligent-tracker-02` P2 **Laxmikant**: Add a 'my tasks' filter to the plan tree so team members can see only the tasks assigned to them. **(91d overdue)**
+- `2026-09-22-intelligent-tracker-02` P2 **Ashwini**: Share the full project plan through UAT with Sreekumar, including the date it will be available. **(90d overdue)** [draft](../drafts/2026-09-22-intelligent-tracker-02.md)
+- `2026-09-24-intelligent-tracker-01` P2 **Laxmikant**: Build the checklist items and add-dependency screens in the plan tree. **(88d overdue)**
+- `2026-09-24-intelligent-tracker-02` P2 **Johan**: Continue building the create functionality for the Change Request module. **(88d overdue)**
+- `2026-09-24-intelligent-tracker-03` P2 **Samuel**: Continue building the create functionality for the Issues module. **(88d overdue)**
+- `2026-09-24-intelligent-tracker-04` P2 **Ashwini**: Send a group mail summarizing today's roadblocks. **(88d overdue)** [draft](../drafts/2026-09-24-intelligent-tracker-04.md)
+- `2026-09-22-intelligent-tracker-01` P2 **Ashwini**: Publish a weekly plan every Monday showing the team's planned activities and dates. **(84d overdue)** [draft](../drafts/2026-09-22-intelligent-tracker-01.md)
 
 ## Everything else open
 - `2026-09-24-intelligent-tracker-05` P1 **Johan**: Implement CR time-block functionality once the Time Logs data structure is finalized., blocked by Time Logs module completion
